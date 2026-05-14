@@ -1,0 +1,7 @@
+requirements:
+Python 3.x
+tkinter
+Pillow
+requests
+pyperclip
+zxcvbn
